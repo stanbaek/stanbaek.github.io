@@ -28,11 +28,11 @@
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
 
-    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=fa44fd50" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=a3416100" />
     <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=13237357" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css?v=6644e6bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/tabs.css?v=4c969af8" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
@@ -442,7 +442,10 @@ document.write(`
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#comparing-pythonic-vs-non-pythonic-list-construction">Comparing Pythonic vs Non-Pythonic List Construction</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#simplifying-conditional-statements">Simplifying Conditional Statements</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ternary-operator">Ternary Operator</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#loops">Loops</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#loops">Loops</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#why-iterating-with-an-index-is-not-pythonic">Why Iterating with an Index Is Not Pythonic</a></li>
+</ul>
+</li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#iterating-through-multiple-lists">Iterating Through Multiple Lists</a></li>
 </ul>
 </li>
@@ -891,12 +894,15 @@ document.write(`
 <p>Using list, set, and dictionary comprehensions to write concise and expressive code.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">squares</span> <span class="o">=</span> <span class="p">[</span><span class="n">n</span><span class="o">*</span><span class="n">n</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">10</span><span class="p">)]</span>
-<span class="n">evens</span>   <span class="o">=</span> <span class="p">{</span><span class="n">n</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">20</span><span class="p">)</span> <span class="k">if</span> <span class="n">n</span> <span class="o">%</span> <span class="mi">2</span> <span class="o">==</span> <span class="mi">0</span><span class="p">}</span>
-<span class="n">freqs</span>   <span class="o">=</span> <span class="p">{</span><span class="n">c</span><span class="p">:</span> <span class="nb">ord</span><span class="p">(</span><span class="n">c</span><span class="p">)</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="s2">&quot;ACE&quot;</span><span class="p">}</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># list comprehension: square every number 0-9</span>
+<span class="n">squares</span> <span class="o">=</span> <span class="p">[</span><span class="n">n</span><span class="o">*</span><span class="n">n</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">10</span><span class="p">)]</span>              
+<span class="c1"># set comprehension: keep only even numbers</span>
+<span class="n">evens</span>   <span class="o">=</span> <span class="p">{</span><span class="n">n</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">20</span><span class="p">)</span> <span class="k">if</span> <span class="n">n</span> <span class="o">%</span> <span class="mi">2</span> <span class="o">==</span> <span class="mi">0</span><span class="p">}</span>   
+<span class="c1"># dict comprehension: map each character to its ASCII code</span>
+<span class="n">ascii</span>   <span class="o">=</span> <span class="p">{</span><span class="n">c</span><span class="p">:</span> <span class="nb">ord</span><span class="p">(</span><span class="n">c</span><span class="p">)</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="s2">&quot;ACE&quot;</span><span class="p">}</span>             
 <span class="nb">print</span><span class="p">(</span><span class="n">squares</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">evens</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">freqs</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">ascii</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -904,17 +910,17 @@ document.write(`
 </section>
 <section id="comparing-pythonic-vs-non-pythonic-list-construction">
 <h3>Comparing Pythonic vs Non-Pythonic List Construction<a class="headerlink" href="#comparing-pythonic-vs-non-pythonic-list-construction" title="Link to this heading">#</a></h3>
-<p>The following Pythonic version is faster because list comprehensions are optimized internally in C, reducing overhead from repeated method calls like .append() in loops. It also avoids the need to <strong>grow the list dynamically</strong>, which improves memory efficiency.</p>
+<p>The following Pythonic version is faster than the explicit loop, even though <strong>both versions build the list one element at a time</strong> – a list comprehension does not secretly pre-allocate the whole list up front. The speed gain comes from <em>how</em> each element gets added: an explicit loop looks up the <code class="docutils literal notranslate"><span class="pre">.append</span></code> method and calls it as a full Python function on every iteration, while a comprehension compiles to a dedicated bytecode instruction that appends directly, skipping that repeated lookup and function call.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Non-pythonic: the list grows dynamically</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Non-Pythonic: builds the list one element at a time with .append()</span>
 <span class="n">squares</span> <span class="o">=</span> <span class="p">[]</span>
 <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">10</span><span class="p">):</span>
-    <span class="n">squares</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">i</span> <span class="o">*</span> <span class="n">i</span><span class="p">)</span>
+    <span class="c1"># each call looks up .append and grows the list</span>
+    <span class="n">squares</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">i</span> <span class="o">*</span> <span class="n">i</span><span class="p">)</span>      
 <span class="nb">print</span><span class="p">(</span><span class="n">squares</span><span class="p">)</span>
 
-<span class="c1"># Pythonic: Concise and much faster</span>
-<span class="n">squares</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="c1"># Pythonic: concise, and faster (see explanation below)</span>
 <span class="n">squares</span> <span class="o">=</span> <span class="p">[</span><span class="n">i</span> <span class="o">*</span> <span class="n">i</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">10</span><span class="p">)]</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">squares</span><span class="p">)</span>
 </pre></div>
@@ -925,12 +931,18 @@ document.write(`
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">squares</span> <span class="o">=</span> <span class="p">[</span><span class="n">i</span> <span class="o">*</span> <span class="n">i</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">10</span><span class="p">)]</span>
 </pre></div>
 </div>
-<p><strong>does not dynamically grow the list</strong> during execution like <code class="docutils literal notranslate"><span class="pre">.append()</span></code> does. Instead, Python’s list comprehension:</p>
+<p>does <strong>not</strong> pre-allocate memory for the whole list in advance – Python has no general way to know how many items a comprehension will produce (the source could be a generator, filtered by an <code class="docutils literal notranslate"><span class="pre">if</span></code> clause, etc.), so the list still grows one item at a time using the same amortized strategy as <code class="docutils literal notranslate"><span class="pre">.append()</span></code>.</p>
+<p>What actually makes it faster:</p>
 <ol class="arabic simple">
-<li><p><strong>Pre-allocates memory</strong> for the entire list because the size is known in advance (<code class="docutils literal notranslate"><span class="pre">range(10)</span></code> has 10 elements).</p></li>
-<li><p><strong>Executes in C-level bytecode</strong>, which is much faster than repeatedly calling Python-level methods like <code class="docutils literal notranslate"><span class="pre">.append()</span></code>.</p></li>
+<li><p><strong>No repeated attribute lookup or function call.</strong> <code class="docutils literal notranslate"><span class="pre">squares.append(i</span> <span class="pre">*</span> <span class="pre">i)</span></code> has to look up <code class="docutils literal notranslate"><span class="pre">.append</span></code> on <code class="docutils literal notranslate"><span class="pre">squares</span></code> and call it as a Python function on every pass through the loop. A comprehension compiles its body into a dedicated <code class="docutils literal notranslate"><span class="pre">LIST_APPEND</span></code> bytecode instruction that adds the value directly, without that overhead.</p></li>
+<li><p><strong>Less loop bookkeeping.</strong> The comprehension runs as its own small, specialized code object, with less general-purpose overhead than a full Python <code class="docutils literal notranslate"><span class="pre">for</span></code> statement.</p></li>
 </ol>
-<p>This means the list is created in one go, avoiding the overhead of resizing and method calls, which is why it’s both faster and more memory-efficient.</p>
+<p>You can see this directly with <code class="docutils literal notranslate"><span class="pre">dis</span></code>:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">dis</span>
+<span class="n">dis</span><span class="o">.</span><span class="n">dis</span><span class="p">(</span><span class="nb">compile</span><span class="p">(</span><span class="s1">&#39;[i * i for i in range(10)]&#39;</span><span class="p">,</span> <span class="s1">&#39;&lt;string&gt;&#39;</span><span class="p">,</span> <span class="s1">&#39;eval&#39;</span><span class="p">))</span>
+</pre></div>
+</div>
+<p>Look for <code class="docutils literal notranslate"><span class="pre">BUILD_LIST</span> <span class="pre">0</span></code> (an empty list) followed by <code class="docutils literal notranslate"><span class="pre">LIST_APPEND</span></code> inside the loop – confirmation that the list is still built incrementally, not pre-sized.</p>
 </section>
 <section id="simplifying-conditional-statements">
 <h3>Simplifying Conditional Statements<a class="headerlink" href="#simplifying-conditional-statements" title="Link to this heading">#</a></h3>
@@ -939,7 +951,9 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># hand = input(&quot;What would you like to play? &quot;)</span>
-<span class="n">hand</span> <span class="o">=</span> <span class="s1">&#39;Shears&#39;</span>
+<span class="n">hand</span> <span class="o">=</span> <span class="s1">&#39;Shears&#39;</span>  <span class="c1"># intentionally invalid, so the code falls through to the else branch</span>
+
+<span class="c1"># Non-Pythonic: each valid option needs its own branch</span>
 <span class="k">if</span> <span class="n">hand</span> <span class="o">==</span> <span class="s2">&quot;Rock&quot;</span><span class="p">:</span>
     <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;It is a valid play.&quot;</span><span class="p">)</span>
 <span class="k">elif</span> <span class="n">hand</span> <span class="o">==</span> <span class="s2">&quot;Paper&quot;</span><span class="p">:</span>
@@ -957,6 +971,8 @@ document.write(`
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># hand = input(&quot;What would you like to play? &quot;)</span>
 <span class="n">hand</span> <span class="o">=</span> <span class="s1">&#39;Shears&#39;</span>
+
+<span class="c1"># Better: one combined condition, but `hand ==` is still repeated three times</span>
 <span class="k">if</span> <span class="n">hand</span> <span class="o">==</span> <span class="s2">&quot;Rock&quot;</span> <span class="ow">or</span> <span class="n">hand</span> <span class="o">==</span> <span class="s2">&quot;Paper&quot;</span> <span class="ow">or</span> <span class="n">hand</span> <span class="o">==</span> <span class="s2">&quot;Scissors&quot;</span><span class="p">:</span>
     <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;It is a valid play&quot;</span><span class="p">)</span>
 <span class="k">else</span><span class="p">:</span>    
@@ -968,12 +984,14 @@ document.write(`
 <p>The most <strong>Pythonic</strong> approach uses <code class="docutils literal notranslate"><span class="pre">in</span></code> to check if a value exists in a tuple, making the code concise and elegant.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># hand = input(&quot;What would you like to play? &quot;)  # This is Pythonic</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># hand = input(&quot;What would you like to play? &quot;)</span>
 <span class="n">hand</span> <span class="o">=</span> <span class="s1">&#39;Shears&#39;</span>
-<span class="k">if</span> <span class="n">hand</span> <span class="ow">in</span>  <span class="p">(</span><span class="s2">&quot;Rock&quot;</span><span class="p">,</span> <span class="s2">&quot;Paper&quot;</span><span class="p">,</span> <span class="s2">&quot;Scissors&quot;</span><span class="p">):</span>  
+
+<span class="c1"># Pythonic: `in` checks membership against a tuple in one concise expression</span>
+<span class="k">if</span> <span class="n">hand</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;Rock&quot;</span><span class="p">,</span> <span class="s2">&quot;Paper&quot;</span><span class="p">,</span> <span class="s2">&quot;Scissors&quot;</span><span class="p">):</span>
     <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;It is a valid play&quot;</span><span class="p">)</span>
 <span class="k">else</span><span class="p">:</span>    
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;It is an invalid play&quot;</span><span class="p">)</span>    
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;It is an invalid play&quot;</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -987,6 +1005,7 @@ document.write(`
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">y</span> <span class="o">=</span> <span class="mi">1</span>
 
+<span class="c1"># Standard if-else assignment</span>
 <span class="k">if</span> <span class="n">y</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
     <span class="n">x</span> <span class="o">=</span> <span class="mi">1</span>
 <span class="k">else</span><span class="p">:</span> 
@@ -999,21 +1018,96 @@ document.write(`
 <p><strong>Pythonic Ternary Expression</strong>: This version condenses the logic into a single line, improving readability and conciseness.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="mi">1</span> <span class="k">if</span> <span class="n">y</span> <span class="o">==</span> <span class="mi">1</span> <span class="k">else</span> <span class="mi">0</span>  <span class="c1"># This is Pythonic</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="mi">1</span> <span class="k">if</span> <span class="n">y</span> <span class="o">==</span> <span class="mi">1</span> <span class="k">else</span> <span class="mi">0</span>  <span class="c1"># Pythonic ternary: &lt;value_if_true&gt; if &lt;condition&gt; else &lt;value_if_false&gt;</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 </div>
+<a class="reference internal image-reference" href="../_images/being_programmer.jpg"><img alt="../_images/being_programmer.jpg" src="../_images/being_programmer.jpg" style="width: 400px;" />
+</a>
 </section>
 <section id="loops">
 <h3>Loops<a class="headerlink" href="#loops" title="Link to this heading">#</a></h3>
 <p>Exploring Pythonic ways to iterate over sequences with index tracking.</p>
+<section id="why-iterating-with-an-index-is-not-pythonic">
+<h4>Why Iterating with an Index Is Not Pythonic<a class="headerlink" href="#why-iterating-with-an-index-is-not-pythonic" title="Link to this heading">#</a></h4>
+<p>A pattern often carried over from other languages (C, Java, MATLAB) is to loop over a range of indices and use each index to look up an element:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">names</span><span class="p">)):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">names</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
+</pre></div>
+</div>
+<p>This works, but it isn’t idiomatic Python:</p>
+<ul class="simple">
+<li><p><strong>Indirect</strong>: every iteration computes an index <code class="docutils literal notranslate"><span class="pre">i</span></code>, then uses it to look up <code class="docutils literal notranslate"><span class="pre">names[i]</span></code> – an extra step Python’s <code class="docutils literal notranslate"><span class="pre">for</span></code> loop doesn’t need.</p></li>
+<li><p><strong>Less general</strong>: <code class="docutils literal notranslate"><span class="pre">range(len(x))</span></code> requires <code class="docutils literal notranslate"><span class="pre">x</span></code> to support both <code class="docutils literal notranslate"><span class="pre">len()</span></code> and integer indexing, so it fails on iterables that don’t – generators, file objects, sets, and more.</p></li>
+<li><p><strong>Error-prone</strong>: off-by-one mistakes (<code class="docutils literal notranslate"><span class="pre">range(len(names)</span> <span class="pre">-</span> <span class="pre">1)</span></code>, starting at 1 instead of 0, …) are a classic source of bugs.</p></li>
+<li><p><strong>Harder to read</strong>: <code class="docutils literal notranslate"><span class="pre">for</span> <span class="pre">name</span> <span class="pre">in</span> <span class="pre">names:</span></code> reads like English; <code class="docutils literal notranslate"><span class="pre">for</span> <span class="pre">i</span> <span class="pre">in</span> <span class="pre">range(len(names)):</span></code> forces the reader to mentally substitute <code class="docutils literal notranslate"><span class="pre">names[i]</span></code> everywhere <code class="docutils literal notranslate"><span class="pre">i</span></code> appears.</p></li>
+</ul>
+<p>Python’s <code class="docutils literal notranslate"><span class="pre">for</span></code> loop is built to iterate directly over any <em>iterable</em>, so in most cases you don’t need an index at all.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Peter Parker&#39;</span><span class="p">,</span> <span class="s1">&#39;Clark Kent&#39;</span><span class="p">,</span> <span class="s1">&#39;Wade Wilson&#39;</span><span class="p">,</span> <span class="s1">&#39;Bruce Wayne&#39;</span><span class="p">,</span> <span class="s1">&#39;Dr. Baek&#39;</span><span class="p">]</span>
+
+<span class="c1"># Non-Pythonic: loop over indices, then index into the list on every iteration</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">names</span><span class="p">)):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">names</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>The Pythonic version iterates over the elements directly – no indices, no lookups:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Pythonic: iterate directly over the elements</span>
+<span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="n">names</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>Indexing also costs a little more at runtime: each <code class="docutils literal notranslate"><span class="pre">names[i]</span></code> triggers a separate <code class="docutils literal notranslate"><span class="pre">__getitem__</span></code> call, on top of the overhead of <code class="docutils literal notranslate"><span class="pre">range()</span></code> and <code class="docutils literal notranslate"><span class="pre">len()</span></code>. Python’s direct iteration protocol avoids that extra call. You can see the difference with <code class="docutils literal notranslate"><span class="pre">timeit</span></code>:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">timeit</span>
+
+<span class="n">names_big</span> <span class="o">=</span> <span class="p">[</span><span class="sa">f</span><span class="s1">&#39;name</span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s1">&#39;</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">100_000</span><span class="p">)]</span>
+
+<span class="c1"># Time the indexed version</span>
+<span class="n">t_indexed</span> <span class="o">=</span> <span class="n">timeit</span><span class="o">.</span><span class="n">timeit</span><span class="p">(</span>
+    <span class="s1">&#39;for i in range(len(names_big)): names_big[i]&#39;</span><span class="p">,</span>
+    <span class="nb">globals</span><span class="o">=</span><span class="nb">globals</span><span class="p">(),</span> <span class="n">number</span><span class="o">=</span><span class="mi">100</span>
+<span class="p">)</span>
+
+<span class="c1"># Time the direct iteration</span>
+<span class="n">t_direct</span> <span class="o">=</span> <span class="n">timeit</span><span class="o">.</span><span class="n">timeit</span><span class="p">(</span>
+    <span class="s1">&#39;for name in names_big: name&#39;</span><span class="p">,</span>
+    <span class="nb">globals</span><span class="o">=</span><span class="nb">globals</span><span class="p">(),</span> <span class="n">number</span><span class="o">=</span><span class="mi">100</span>
+<span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Indexed loop:  </span><span class="si">{</span><span class="n">t_indexed</span><span class="si">:</span><span class="s1">.4f</span><span class="si">}</span><span class="s1"> s&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Direct loop:   </span><span class="si">{</span><span class="n">t_direct</span><span class="si">:</span><span class="s1">.4f</span><span class="si">}</span><span class="s1"> s&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Indexed loop is </span><span class="si">{</span><span class="n">t_indexed</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">t_direct</span><span class="si">:</span><span class="s1">.2f</span><span class="si">}</span><span class="s1">x slower&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Indexed loop:  0.3451 s
+Direct loop:   0.1445 s
+Indexed loop is 2.39x slower
+</pre></div>
+</div>
+</div>
+</div>
+<p>Of course, sometimes you genuinely need the index too – for example, to print a line number, or to look up a corresponding item in a parallel list. Python still gives you a Pythonic way to do that: <code class="docutils literal notranslate"><span class="pre">enumerate()</span></code> and <code class="docutils literal notranslate"><span class="pre">zip()</span></code>, covered next.</p>
 <p><strong>Manual Indexing with a Loop</strong>: This approach manually tracks the index using a separate variable, which works but is more error-prone and verbose.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># indexing using for loops</span>
-<span class="n">names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Peter Parker&#39;</span><span class="p">,</span> <span class="s1">&#39;Clark Kent&#39;</span><span class="p">,</span> <span class="s1">&#39;Wade Wilson&#39;</span><span class="p">,</span> <span class="s1">&#39;Bruce Wayne&#39;</span><span class="p">,</span> <span class="s1">&#39;Dr. Baek&#39;</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Peter Parker&#39;</span><span class="p">,</span> <span class="s1">&#39;Clark Kent&#39;</span><span class="p">,</span> <span class="s1">&#39;Wade Wilson&#39;</span><span class="p">,</span> <span class="s1">&#39;Bruce Wayne&#39;</span><span class="p">,</span> <span class="s1">&#39;Dr. Baek&#39;</span><span class="p">]</span>
+
+<span class="c1"># Manual index tracking: a separate counter variable has to be created,</span>
+<span class="c1"># incremented by hand, and kept in sync with the loop -- easy to get wrong</span>
+<span class="c1"># (e.g. incrementing in the wrong place, or forgetting it entirely).</span>
 <span class="n">index</span> <span class="o">=</span> <span class="mi">0</span>
 <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="n">names</span><span class="p">:</span>
     <span class="nb">print</span><span class="p">(</span><span class="n">index</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span>
@@ -1026,6 +1120,8 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Peter Parker&#39;</span><span class="p">,</span> <span class="s1">&#39;Clark Kent&#39;</span><span class="p">,</span> <span class="s1">&#39;Wade Wilson&#39;</span><span class="p">,</span> <span class="s1">&#39;Bruce Wayne&#39;</span><span class="p">,</span> <span class="s1">&#39;Dr. Baek&#39;</span><span class="p">]</span>
+
+<span class="c1"># enumerate() yields (index, value) pairs directly -- no manual counter needed</span>
 <span class="k">for</span> <span class="n">index</span><span class="p">,</span> <span class="n">name</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">names</span><span class="p">):</span>
     <span class="nb">print</span><span class="p">(</span><span class="n">index</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span>
 </pre></div>
@@ -1036,12 +1132,15 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Peter Parker&#39;</span><span class="p">,</span> <span class="s1">&#39;Clark Kent&#39;</span><span class="p">,</span> <span class="s1">&#39;Wade Wilson&#39;</span><span class="p">,</span> <span class="s1">&#39;Bruce Wayne&#39;</span><span class="p">,</span> <span class="s1">&#39;Dr. Baek&#39;</span><span class="p">]</span>
+
+<span class="c1"># start=1 shifts the reported index without changing the underlying list</span>
 <span class="k">for</span> <span class="n">index</span><span class="p">,</span> <span class="n">name</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">names</span><span class="p">,</span> <span class="n">start</span><span class="o">=</span><span class="mi">1</span><span class="p">):</span>
     <span class="nb">print</span><span class="p">(</span><span class="n">index</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 </div>
+</section>
 </section>
 <section id="iterating-through-multiple-lists">
 <h3>Iterating Through Multiple Lists<a class="headerlink" href="#iterating-through-multiple-lists" title="Link to this heading">#</a></h3>
@@ -1050,6 +1149,9 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">heroes</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Spiderman&#39;</span><span class="p">,</span> <span class="s1">&#39;Superman&#39;</span><span class="p">,</span> <span class="s1">&#39;Deadpool&#39;</span><span class="p">,</span> <span class="s1">&#39;Batman&#39;</span><span class="p">,</span> <span class="s1">&#39;Pirate Captain&#39;</span><span class="p">]</span>
+
+<span class="c1"># Using the index from enumerate() to look up the matching item in a second list --</span>
+<span class="c1"># works, but still relies on indexing and assumes both lists are the same length</span>
 <span class="k">for</span> <span class="n">index</span><span class="p">,</span> <span class="n">name</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">names</span><span class="p">):</span>
     <span class="n">hero</span> <span class="o">=</span> <span class="n">heroes</span><span class="p">[</span><span class="n">index</span><span class="p">]</span>
     <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1"> is actually </span><span class="si">{</span><span class="n">hero</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
@@ -1060,7 +1162,8 @@ document.write(`
 <p><strong>Using <code class="docutils literal notranslate"><span class="pre">zip()</span></code> for Parallel Iteration</strong>: <code class="docutils literal notranslate"><span class="pre">zip()</span></code> pairs elements from multiple lists, making the code cleaner and more readable when iterating through them together.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">hero</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">names</span><span class="p">,</span> <span class="n">heroes</span><span class="p">):</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># zip() pairs up corresponding elements from both lists directly -- no indexing at all</span>
+<span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">hero</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">names</span><span class="p">,</span> <span class="n">heroes</span><span class="p">):</span>
     <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1"> is actually </span><span class="si">{</span><span class="n">hero</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -1070,6 +1173,8 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">universes</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Marvel&#39;</span><span class="p">,</span> <span class="s1">&#39;DC&#39;</span><span class="p">,</span> <span class="s1">&#39;Marvel&#39;</span><span class="p">,</span> <span class="s1">&#39;DC&#39;</span><span class="p">,</span> <span class="s1">&#39;USAFA&#39;</span><span class="p">]</span>
+
+<span class="c1"># zip() scales to any number of lists; it stops at the shortest one if lengths differ</span>
 <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">hero</span><span class="p">,</span> <span class="n">universe</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">names</span><span class="p">,</span> <span class="n">heroes</span><span class="p">,</span> <span class="n">universes</span><span class="p">):</span>
     <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1"> is actually </span><span class="si">{</span><span class="n">hero</span><span class="si">}</span><span class="s1"> from </span><span class="si">{</span><span class="n">universe</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
 </pre></div>
@@ -1173,7 +1278,10 @@ document.write(`
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#comparing-pythonic-vs-non-pythonic-list-construction">Comparing Pythonic vs Non-Pythonic List Construction</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#simplifying-conditional-statements">Simplifying Conditional Statements</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ternary-operator">Ternary Operator</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#loops">Loops</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#loops">Loops</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#why-iterating-with-an-index-is-not-pythonic">Why Iterating with an Index Is Not Pythonic</a></li>
+</ul>
+</li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#iterating-through-multiple-lists">Iterating Through Multiple Lists</a></li>
 </ul>
 </li>
