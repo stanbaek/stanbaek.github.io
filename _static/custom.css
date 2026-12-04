@@ -1,0 +1,9 @@
+/* Hide the external-link arrow icon the theme adds after sidebar links
+   that point outside this book (e.g. the Research/Teaching entries in
+   _toc.yml). The theme's own compiled rule is
+   `nav.bd-links li > a.reference.external:after` (pydata-sphinx-theme.css),
+   so this selector has to match it exactly (or beat its specificity) to win
+   the cascade. */
+nav.bd-links li > a.reference.external::after {
+  content: none !important;
+}
