@@ -79,6 +79,8 @@ sphinx:
   - sphinx_inline_tabs
   config:   # key-value pairs to directly over-ride the Sphinx configuration
     mathjax_path: https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+    html_static_path: ['_static']
+    html_css_files: ['custom.css']
 
 execute:
   execute_notebooks: off
