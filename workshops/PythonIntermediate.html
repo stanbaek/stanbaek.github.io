@@ -16,50 +16,54 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
-  
-  <link href="../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
-
-    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=fa44fd50" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=a3416100" />
-    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css?v=be8a1c11" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/tabs.css?v=4c969af8" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="../_static/doctools.js?v=9a2dae69"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
-    <script src="../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script src="../_static/tabs.js?v=3ee01567"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'workshops/PythonIntermediate';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="icon" href="../_static/favicon.ico"/>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
@@ -67,34 +71,30 @@
     <link rel="prev" title="🐍 Python Basic" href="PythonBasic.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="../search.html"
       method="get">
@@ -102,7 +102,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -110,15 +109,59 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
   <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -127,7 +170,8 @@
       
       
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -157,21 +201,17 @@
     
     
     <img src="../_static/robot.png" class="logo__image only-light" alt="Stan Baek - Home"/>
-    <script>document.write(`<img src="../_static/robot.png" class="logo__image only-dark" alt="Stan Baek - Home"/>`);</script>
+    <img src="../_static/robot.png" class="logo__image only-dark pst-js-only" alt="Stan Baek - Home"/>
   
   
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Search</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
@@ -182,12 +222,16 @@
                 </a>
             </li>
         </ul>
-        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Teaching</span></p>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Research</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1"><a class="reference external" href="https://stanbaek.github.io/ece487">ECE487 Advanced Robotics</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://afnasa-uli.github.io/flightdata">NASA ULI</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Teaching</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference external" href="https://ece487.github.io">ECE487 Advanced Robotics</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://usafa-ece.github.io/ece382/intro.html">ECE382 Embedded Computer Systems</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://stanbaek.github.io/ece387">ECE387 Intro to Robotic Systems</a></li>
-<li class="toctree-l1"><a class="reference external" href="https://usafa-ece.github.io/ece346/intro.html">ECE346 Engineering Math</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://ece-387.github.io">ECE387 Intro to Robotic Systems</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://ece346.github.io">ECE346 Engineering Math</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://usafa-ece.github.io/ece333/intro.html">ECE333 Signals &amp; Systems</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://usafa-ece.github.io/ece281-book/intro.html">ECE281 Digital Design and Computer Architecture</a></li>
 </ul>
@@ -209,9 +253,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -372,7 +421,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -386,25 +435,17 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -426,7 +467,7 @@ document.write(`
                 <h2> Contents </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#agenda">Agenda</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#builtin-containers">1. Built‑in Containers</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#lists">Lists</a></li>
@@ -494,10 +535,10 @@ document.write(`
 <p>Lists are indexed by integers, starting with zero. Use the indexing operator to access and modify individual items of the list:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">names</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;Dave&quot;</span><span class="p">,</span> <span class="s2">&quot;Mark&quot;</span><span class="p">,</span> <span class="s2">&quot;Ann&quot;</span><span class="p">,</span> <span class="s2">&quot;Phil&quot;</span><span class="p">]</span>
-<span class="n">names</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;Jeff&quot;</span>
-<span class="n">names</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s2">&quot;Paula&quot;</span><span class="p">)</span>
-<span class="n">names</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;Thomas&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">names</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"Dave"</span><span class="p">,</span> <span class="s2">"Mark"</span><span class="p">,</span> <span class="s2">"Ann"</span><span class="p">,</span> <span class="s2">"Phil"</span><span class="p">]</span>
+<span class="n">names</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="s2">"Jeff"</span>
+<span class="n">names</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s2">"Paula"</span><span class="p">)</span>
+<span class="n">names</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="s2">"Thomas"</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">names</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -509,14 +550,14 @@ document.write(`
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">mixed</span> <span class="o">=</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="s1">&#39;e&#39;</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="s1">&#39;pi&#39;</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">mixed</span> <span class="o">=</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="s1">'e'</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="s1">'pi'</span><span class="p">]</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">mixed</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">mixed</span><span class="p">[</span><span class="mi">0</span><span class="p">:</span><span class="mi">2</span><span class="p">])</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">mixed</span><span class="p">[:</span><span class="mi">2</span><span class="p">])</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">mixed</span><span class="p">[</span><span class="mi">2</span><span class="p">:</span><span class="mi">5</span><span class="p">])</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">mixed</span><span class="p">[</span><span class="mi">2</span><span class="p">:])</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">mixed</span><span class="p">[</span><span class="o">-</span><span class="mi">2</span><span class="p">:])</span>
-<span class="n">mixed</span><span class="p">[</span><span class="mi">5</span><span class="p">]</span> <span class="o">=</span> <span class="s1">&#39;pi&#39;</span>
+<span class="n">mixed</span><span class="p">[</span><span class="mi">5</span><span class="p">]</span> <span class="o">=</span> <span class="s1">'pi'</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">mixed</span><span class="p">)</span>
 <span class="n">mixed</span><span class="o">.</span><span class="n">extend</span><span class="p">([</span><span class="mi">4</span><span class="p">,</span><span class="mi">5</span><span class="p">])</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">mixed</span><span class="p">)</span>
@@ -549,7 +590,7 @@ document.write(`
 <p>Lists can contain any kind of Python object, including other lists, as in the following example:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="s2">&quot;Dave&quot;</span><span class="p">,</span> <span class="mf">3.14</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;Mark&quot;</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">101</span><span class="p">]],</span> <span class="mi">10</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="s2">"Dave"</span><span class="p">,</span> <span class="mf">3.14</span><span class="p">,</span> <span class="p">[</span><span class="s2">"Mark"</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">101</span><span class="p">]],</span> <span class="mi">10</span><span class="p">]</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -572,7 +613,7 @@ document.write(`
 <p>Tuples are <strong>immutable ordered</strong> sequences of objects. These simple data structures are great for fixed‑size records. You can create a tuple by enclosing group of values in parentheses like this:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">weekdays</span> <span class="o">=</span> <span class="p">(</span><span class="s2">&quot;Mon&quot;</span><span class="p">,</span> <span class="s2">&quot;Tue&quot;</span><span class="p">,</span> <span class="s2">&quot;Wed&quot;</span><span class="p">,</span> <span class="s2">&quot;Thu&quot;</span><span class="p">,</span> <span class="s2">&quot;Fri&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">weekdays</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"Mon"</span><span class="p">,</span> <span class="s2">"Tue"</span><span class="p">,</span> <span class="s2">"Wed"</span><span class="p">,</span> <span class="s2">"Thu"</span><span class="p">,</span> <span class="s2">"Fri"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -580,7 +621,7 @@ document.write(`
 <p>Python often recognizes that a tuple is intended even if the parentheses are missing</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">weekdays</span> <span class="o">=</span> <span class="s2">&quot;Mon&quot;</span><span class="p">,</span> <span class="s2">&quot;Tue&quot;</span><span class="p">,</span> <span class="s2">&quot;Wed&quot;</span><span class="p">,</span> <span class="s2">&quot;Thu&quot;</span><span class="p">,</span> <span class="s2">&quot;Fri&quot;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">weekdays</span> <span class="o">=</span> <span class="s2">"Mon"</span><span class="p">,</span> <span class="s2">"Tue"</span><span class="p">,</span> <span class="s2">"Wed"</span><span class="p">,</span> <span class="s2">"Thu"</span><span class="p">,</span> <span class="s2">"Fri"</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">weekdays</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -589,7 +630,7 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">point</span> <span class="o">=</span> <span class="p">(</span><span class="mf">3.0</span><span class="p">,</span> <span class="mf">4.0</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">point</span><span class="p">,</span> <span class="s2">&quot;length:&quot;</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">point</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">point</span><span class="p">,</span> <span class="s2">"length:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">point</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -614,7 +655,7 @@ document.write(`
 <p>The values in a tuple can be extracted by numerical index just like a list. However, it is more common to unpack tuples into a set of variables like this</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">stock</span> <span class="o">=</span> <span class="s2">&quot;GOOG&quot;</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span> <span class="mf">490.10</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">stock</span> <span class="o">=</span> <span class="s2">"GOOG"</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span> <span class="mf">490.10</span>
 <span class="n">name</span><span class="p">,</span> <span class="n">shares</span> <span class="o">=</span> <span class="n">stock</span><span class="p">[</span><span class="mi">0</span><span class="p">:</span><span class="mi">2</span><span class="p">]</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">shares</span><span class="p">)</span>
 <span class="n">name</span><span class="p">,</span> <span class="n">shares</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">stock</span>
@@ -636,10 +677,10 @@ document.write(`
 <p>You can create a set using curly braces <code class="docutils literal notranslate"><span class="pre">{}</span></code> or the <code class="docutils literal notranslate"><span class="pre">set()</span></code> constructor:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fruits</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;apple&quot;</span><span class="p">,</span> <span class="s2">&quot;banana&quot;</span><span class="p">,</span> <span class="s2">&quot;cherry&quot;</span><span class="p">}</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fruits</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"apple"</span><span class="p">,</span> <span class="s2">"banana"</span><span class="p">,</span> <span class="s2">"cherry"</span><span class="p">}</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">fruits</span><span class="p">)</span>
 
-<span class="n">colors</span> <span class="o">=</span> <span class="nb">set</span><span class="p">([</span><span class="s2">&quot;red&quot;</span><span class="p">,</span> <span class="s2">&quot;green&quot;</span><span class="p">,</span> <span class="s2">&quot;blue&quot;</span><span class="p">])</span>
+<span class="n">colors</span> <span class="o">=</span> <span class="nb">set</span><span class="p">([</span><span class="s2">"red"</span><span class="p">,</span> <span class="s2">"green"</span><span class="p">,</span> <span class="s2">"blue"</span><span class="p">])</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">colors</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -655,13 +696,13 @@ document.write(`
 </div>
 </div>
 <p>Sets are <strong>unordered</strong>, so they do not support indexing or slicing:</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">fruits</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>  <span class="c1"># Error: &#39;set&#39; object is not subscriptable</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">fruits</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>  <span class="c1"># Error: 'set' object is not subscriptable</span>
 </pre></div>
 </div>
 <p>You can add elements to a set using the <code class="docutils literal notranslate"><span class="pre">.add()</span></code> method:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fruits</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="s2">&quot;orange&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fruits</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="s2">"orange"</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">fruits</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -670,8 +711,8 @@ document.write(`
 <p>Sets support <strong>fast membership testing</strong> using the <code class="docutils literal notranslate"><span class="pre">in</span></code> keyword:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;apple&quot;</span> <span class="ow">in</span> <span class="n">fruits</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;grape&quot;</span> <span class="ow">in</span> <span class="n">fruits</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"apple"</span> <span class="ow">in</span> <span class="n">fruits</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"grape"</span> <span class="ow">in</span> <span class="n">fruits</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -711,7 +752,7 @@ document.write(`
 <p>A dictionary is a <strong>mutable</strong>, <strong>unordered</strong> collection of <strong>key-value pairs</strong>. You can create one using curly braces <code class="docutils literal notranslate"><span class="pre">{}</span></code> or the <code class="docutils literal notranslate"><span class="pre">dict()</span></code> constructor:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">person</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;Alice&quot;</span><span class="p">,</span> <span class="s2">&quot;age&quot;</span><span class="p">:</span> <span class="mi">30</span><span class="p">}</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">person</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"name"</span><span class="p">:</span> <span class="s2">"Alice"</span><span class="p">,</span> <span class="s2">"age"</span><span class="p">:</span> <span class="mi">30</span><span class="p">}</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">person</span><span class="p">)</span>
 <span class="n">empty_dict</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">()</span>
 </pre></div>
@@ -721,9 +762,9 @@ document.write(`
 <p>Use square brackets to access values by key, and assign new values or add new pairs:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">person</span><span class="p">[</span><span class="s2">&quot;name&quot;</span><span class="p">])</span>
-<span class="n">person</span><span class="p">[</span><span class="s2">&quot;age&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="mi">31</span>
-<span class="n">person</span><span class="p">[</span><span class="s2">&quot;email&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;alice@example.com&quot;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">person</span><span class="p">[</span><span class="s2">"name"</span><span class="p">])</span>
+<span class="n">person</span><span class="p">[</span><span class="s2">"age"</span><span class="p">]</span> <span class="o">=</span> <span class="mi">31</span>
+<span class="n">person</span><span class="p">[</span><span class="s2">"email"</span><span class="p">]</span> <span class="o">=</span> <span class="s2">"alice@example.com"</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">person</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -732,8 +773,8 @@ document.write(`
 <p>The <code class="docutils literal notranslate"><span class="pre">.get()</span></code> method lets you access values without raising an error if the key is missing:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">person</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;phone&quot;</span><span class="p">))</span>        <span class="c1"># None</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">person</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;phone&quot;</span><span class="p">,</span> <span class="s2">&quot;N/A&quot;</span><span class="p">))</span> <span class="c1"># N/A</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">person</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"phone"</span><span class="p">))</span>        <span class="c1"># None</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">person</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"phone"</span><span class="p">,</span> <span class="s2">"N/A"</span><span class="p">))</span> <span class="c1"># N/A</span>
 </pre></div>
 </div>
 </div>
@@ -741,8 +782,8 @@ document.write(`
 <p>Use <code class="docutils literal notranslate"><span class="pre">.pop()</span></code> or <code class="docutils literal notranslate"><span class="pre">del</span></code> to remove key-value pairs:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">person</span><span class="o">.</span><span class="n">pop</span><span class="p">(</span><span class="s2">&quot;email&quot;</span><span class="p">)</span>
-<span class="k">del</span> <span class="n">person</span><span class="p">[</span><span class="s2">&quot;age&quot;</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">person</span><span class="o">.</span><span class="n">pop</span><span class="p">(</span><span class="s2">"email"</span><span class="p">)</span>
+<span class="k">del</span> <span class="n">person</span><span class="p">[</span><span class="s2">"age"</span><span class="p">]</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">person</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -751,10 +792,10 @@ document.write(`
 <p>You can iterate over keys, values, or both:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">person</span><span class="p">[</span><span class="s2">&quot;age&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="mi">31</span>
-<span class="n">person</span><span class="p">[</span><span class="s2">&quot;email&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;alice@example.com&quot;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">person</span><span class="p">[</span><span class="s2">"age"</span><span class="p">]</span> <span class="o">=</span> <span class="mi">31</span>
+<span class="n">person</span><span class="p">[</span><span class="s2">"email"</span><span class="p">]</span> <span class="o">=</span> <span class="s2">"alice@example.com"</span>
 <span class="k">for</span> <span class="n">key</span><span class="p">,</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">person</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">key</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">value</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">key</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">value</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -766,11 +807,11 @@ document.write(`
 <p>A string is a <code class="docutils literal notranslate"><span class="pre">immutable</span></code> sequence of characters enclosed in single, double, or triple quotes:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">greeting</span> <span class="o">=</span> <span class="s2">&quot;Hello&quot;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">greeting</span> <span class="o">=</span> <span class="s2">"Hello"</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">greeting</span><span class="p">)</span>
-<span class="n">name</span> <span class="o">=</span> <span class="s1">&#39;Alice&#39;</span>
+<span class="n">name</span> <span class="o">=</span> <span class="s1">'Alice'</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
-<span class="n">message</span> <span class="o">=</span> <span class="s2">&quot;&quot;&quot;This is a multi-line string.&quot;&quot;&quot;</span>
+<span class="n">message</span> <span class="o">=</span> <span class="s2">"""This is a multi-line string."""</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">message</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -779,11 +820,11 @@ document.write(`
 <p>The same type of quote used to start a string must be used to terminate it.  Triple-quoted strings capture all the text that appears prior to the terminating triple quote, as opposed to single- and double-quoted strings, which must be  specified on one logical line.  Triple-quoted strings are useful when the contents of a string literal span multiple lines of text such as the following:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;Content-type: text/html</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">'''Content-type: text/html</span>
 
 <span class="s1">&lt;h1&gt; Hello World &lt;/h1&gt;</span>
-<span class="s1">Click &lt;a href=&quot;http://www.python.org&quot;&gt;here&lt;/a&gt;.</span>
-<span class="s1">&#39;&#39;&#39;</span><span class="p">)</span>
+<span class="s1">Click &lt;a href="http://www.python.org"&gt;here&lt;/a&gt;.</span>
+<span class="s1">'''</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -800,10 +841,10 @@ document.write(`
 <p>Use <code class="docutils literal notranslate"><span class="pre">+</span></code> to join strings and <code class="docutils literal notranslate"><span class="pre">*</span></code> to repeat them:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">full</span> <span class="o">=</span> <span class="n">greeting</span> <span class="o">+</span> <span class="s2">&quot;, &quot;</span> <span class="o">+</span> <span class="n">name</span> <span class="o">+</span> <span class="s2">&quot;!&quot;</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">full</span><span class="p">)</span>  <span class="c1"># &#39;Hello, Alice!&#39;</span>
-<span class="n">echo</span> <span class="o">=</span> <span class="s2">&quot;Hi! &quot;</span> <span class="o">*</span> <span class="mi">3</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">echo</span><span class="p">)</span>  <span class="c1"># &#39;Hi! Hi! Hi! &#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">full</span> <span class="o">=</span> <span class="n">greeting</span> <span class="o">+</span> <span class="s2">", "</span> <span class="o">+</span> <span class="n">name</span> <span class="o">+</span> <span class="s2">"!"</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">full</span><span class="p">)</span>  <span class="c1"># 'Hello, Alice!'</span>
+<span class="n">echo</span> <span class="o">=</span> <span class="s2">"Hi! "</span> <span class="o">*</span> <span class="mi">3</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">echo</span><span class="p">)</span>  <span class="c1"># 'Hi! Hi! Hi! '</span>
 </pre></div>
 </div>
 </div>
@@ -811,9 +852,9 @@ document.write(`
 <p>Strings can be sliced using the same syntax as lists:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">word</span> <span class="o">=</span> <span class="s2">&quot;Python&quot;</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">word</span><span class="p">[</span><span class="mi">0</span><span class="p">:</span><span class="mi">3</span><span class="p">])</span>   <span class="c1"># &#39;Pyt&#39;</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">word</span><span class="p">[::</span><span class="mi">2</span><span class="p">])</span>   <span class="c1"># &#39;Pto&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">word</span> <span class="o">=</span> <span class="s2">"Python"</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">word</span><span class="p">[</span><span class="mi">0</span><span class="p">:</span><span class="mi">3</span><span class="p">])</span>   <span class="c1"># 'Pyt'</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">word</span><span class="p">[::</span><span class="mi">2</span><span class="p">])</span>   <span class="c1"># 'Pto'</span>
 </pre></div>
 </div>
 </div>
@@ -821,10 +862,10 @@ document.write(`
 <p>Strings are <strong>immutable</strong>, meaning their contents cannot be changed after creation:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">text</span> <span class="o">=</span> <span class="s2">&quot;hello&quot;</span>
-<span class="c1"># text[0] = &quot;H&quot;  # Error: strings can&#39;t be modified</span>
-<span class="n">new_text</span> <span class="o">=</span> <span class="s2">&quot;H&quot;</span> <span class="o">+</span> <span class="n">text</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">new_text</span><span class="p">)</span>  <span class="c1"># &#39;Hello&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">text</span> <span class="o">=</span> <span class="s2">"hello"</span>
+<span class="c1"># text[0] = "H"  # Error: strings can't be modified</span>
+<span class="n">new_text</span> <span class="o">=</span> <span class="s2">"H"</span> <span class="o">+</span> <span class="n">text</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">new_text</span><span class="p">)</span>  <span class="c1"># 'Hello'</span>
 </pre></div>
 </div>
 </div>
@@ -832,25 +873,25 @@ document.write(`
 <p>Python offers multiple ways to format strings. Here are some common methods:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">title</span> <span class="o">=</span> <span class="s2">&quot;The legendary pirate captain&quot;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">title</span> <span class="o">=</span> <span class="s2">"The legendary pirate captain"</span>
 <span class="n">age</span> <span class="o">=</span> <span class="mf">726.25</span>
 
 <span class="c1"># method 1: (formatted-string)%(values)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="si">%s</span><span class="s2"> is </span><span class="si">%f</span><span class="s2"> years old.&quot;</span><span class="o">%</span><span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="n">age</span><span class="p">))</span>     <span class="c1"># print a string and a floating point</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="si">%s</span><span class="s2"> is </span><span class="si">%.4f</span><span class="s2"> years old.&quot;</span><span class="o">%</span><span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="n">age</span><span class="p">))</span>   <span class="c1"># 4 decimal places</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="si">%s</span><span class="s2"> is </span><span class="si">%10.4f</span><span class="s2"> years old.&quot;</span><span class="o">%</span><span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="n">age</span><span class="p">))</span> <span class="c1"># allocate 10 spaces</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="si">%s</span><span class="s2"> is </span><span class="si">%d</span><span class="s2"> years old.&quot;</span><span class="o">%</span><span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="n">age</span><span class="p">))</span>     <span class="c1"># print it as integer</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="si">%s</span><span class="s2"> is </span><span class="si">%10d</span><span class="s2"> years old.&quot;</span><span class="o">%</span><span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="n">age</span><span class="p">))</span>   <span class="c1"># allocate 10 spaces</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="si">%s</span><span class="s2"> is </span><span class="si">%f</span><span class="s2"> years old."</span><span class="o">%</span><span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="n">age</span><span class="p">))</span>     <span class="c1"># print a string and a floating point</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="si">%s</span><span class="s2"> is </span><span class="si">%.4f</span><span class="s2"> years old."</span><span class="o">%</span><span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="n">age</span><span class="p">))</span>   <span class="c1"># 4 decimal places</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="si">%s</span><span class="s2"> is </span><span class="si">%10.4f</span><span class="s2"> years old."</span><span class="o">%</span><span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="n">age</span><span class="p">))</span> <span class="c1"># allocate 10 spaces</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="si">%s</span><span class="s2"> is </span><span class="si">%d</span><span class="s2"> years old."</span><span class="o">%</span><span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="n">age</span><span class="p">))</span>     <span class="c1"># print it as integer</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="si">%s</span><span class="s2"> is </span><span class="si">%10d</span><span class="s2"> years old."</span><span class="o">%</span><span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="n">age</span><span class="p">))</span>   <span class="c1"># allocate 10 spaces</span>
 
 <span class="c1"># method 2: (formatted-string).format(values)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="si">{}</span><span class="s2"> is </span><span class="si">{}</span><span class="s2"> years old.&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="n">age</span><span class="p">))</span> 
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="si">{}</span><span class="s2"> is </span><span class="si">{:0.4f}</span><span class="s2"> years old.&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="n">age</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="si">{}</span><span class="s2"> is </span><span class="si">{:10.4f}</span><span class="s2"> years old.&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="n">age</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="si">{}</span><span class="s2"> is </span><span class="si">{}</span><span class="s2"> years old."</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="n">age</span><span class="p">))</span> 
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="si">{}</span><span class="s2"> is </span><span class="si">{:0.4f}</span><span class="s2"> years old."</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="n">age</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="si">{}</span><span class="s2"> is </span><span class="si">{:10.4f}</span><span class="s2"> years old."</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="n">age</span><span class="p">))</span>
 
 <span class="c1"># method 3: f(formatted-string with values)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">title</span><span class="si">}</span><span class="s2"> is </span><span class="si">{</span><span class="n">age</span><span class="si">}</span><span class="s2"> years old.&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">title</span><span class="si">}</span><span class="s2"> is </span><span class="si">{</span><span class="n">age</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2"> years old.&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">title</span><span class="si">}</span><span class="s2"> is </span><span class="si">{</span><span class="n">age</span><span class="si">:</span><span class="s2">10.4f</span><span class="si">}</span><span class="s2"> years old.&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">title</span><span class="si">}</span><span class="s2"> is </span><span class="si">{</span><span class="n">age</span><span class="si">}</span><span class="s2"> years old."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">title</span><span class="si">}</span><span class="s2"> is </span><span class="si">{</span><span class="n">age</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2"> years old."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">title</span><span class="si">}</span><span class="s2"> is </span><span class="si">{</span><span class="n">age</span><span class="si">:</span><span class="s2">10.4f</span><span class="si">}</span><span class="s2"> years old."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -875,10 +916,10 @@ document.write(`
 <span class="n">gradebook</span> <span class="o">=</span> <span class="o">...</span>
 <span class="n">window</span> <span class="o">=</span> <span class="o">...</span>
 
-<span class="c1"># Quick checks (uncomment when you&#39;ve written your answers)</span>
+<span class="c1"># Quick checks (uncomment when you've written your answers)</span>
 <span class="c1"># assert unique_ids == {101,102,103}</span>
 <span class="c1"># assert isinstance(position, tuple) and len(position) == 3</span>
-<span class="c1"># assert gradebook == {&quot;Ana&quot;:92, &quot;Bo&quot;:90, &quot;Cat&quot;:88}</span>
+<span class="c1"># assert gradebook == {"Ana":92, "Bo":90, "Cat":88}</span>
 <span class="c1"># assert window == [1,2,3,4,5]</span>
 </pre></div>
 </div>
@@ -899,7 +940,7 @@ document.write(`
 <span class="c1"># set comprehension: keep only even numbers</span>
 <span class="n">evens</span>   <span class="o">=</span> <span class="p">{</span><span class="n">n</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">20</span><span class="p">)</span> <span class="k">if</span> <span class="n">n</span> <span class="o">%</span> <span class="mi">2</span> <span class="o">==</span> <span class="mi">0</span><span class="p">}</span>   
 <span class="c1"># dict comprehension: map each character to its ASCII code</span>
-<span class="n">ascii</span>   <span class="o">=</span> <span class="p">{</span><span class="n">c</span><span class="p">:</span> <span class="nb">ord</span><span class="p">(</span><span class="n">c</span><span class="p">)</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="s2">&quot;ACE&quot;</span><span class="p">}</span>             
+<span class="n">ascii</span>   <span class="o">=</span> <span class="p">{</span><span class="n">c</span><span class="p">:</span> <span class="nb">ord</span><span class="p">(</span><span class="n">c</span><span class="p">)</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="s2">"ACE"</span><span class="p">}</span>             
 <span class="nb">print</span><span class="p">(</span><span class="n">squares</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">evens</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">ascii</span><span class="p">)</span>
@@ -938,8 +979,8 @@ document.write(`
 <li><p><strong>Less loop bookkeeping.</strong> The comprehension runs as its own small, specialized code object, with less general-purpose overhead than a full Python <code class="docutils literal notranslate"><span class="pre">for</span></code> statement.</p></li>
 </ol>
 <p>You can see this directly with <code class="docutils literal notranslate"><span class="pre">dis</span></code>:</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">dis</span>
-<span class="n">dis</span><span class="o">.</span><span class="n">dis</span><span class="p">(</span><span class="nb">compile</span><span class="p">(</span><span class="s1">&#39;[i * i for i in range(10)]&#39;</span><span class="p">,</span> <span class="s1">&#39;&lt;string&gt;&#39;</span><span class="p">,</span> <span class="s1">&#39;eval&#39;</span><span class="p">))</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">dis</span>
+<span class="n">dis</span><span class="o">.</span><span class="n">dis</span><span class="p">(</span><span class="nb">compile</span><span class="p">(</span><span class="s1">'[i * i for i in range(10)]'</span><span class="p">,</span> <span class="s1">'&lt;string&gt;'</span><span class="p">,</span> <span class="s1">'eval'</span><span class="p">))</span>
 </pre></div>
 </div>
 <p>Look for <code class="docutils literal notranslate"><span class="pre">BUILD_LIST</span> <span class="pre">0</span></code> (an empty list) followed by <code class="docutils literal notranslate"><span class="pre">LIST_APPEND</span></code> inside the loop – confirmation that the list is still built incrementally, not pre-sized.</p>
@@ -950,18 +991,18 @@ document.write(`
 <p>The followng code checks each condition separately, which works but is verbose and harder to maintain.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># hand = input(&quot;What would you like to play? &quot;)</span>
-<span class="n">hand</span> <span class="o">=</span> <span class="s1">&#39;Shears&#39;</span>  <span class="c1"># intentionally invalid, so the code falls through to the else branch</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># hand = input("What would you like to play? ")</span>
+<span class="n">hand</span> <span class="o">=</span> <span class="s1">'Shears'</span>  <span class="c1"># intentionally invalid, so the code falls through to the else branch</span>
 
 <span class="c1"># Non-Pythonic: each valid option needs its own branch</span>
-<span class="k">if</span> <span class="n">hand</span> <span class="o">==</span> <span class="s2">&quot;Rock&quot;</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;It is a valid play.&quot;</span><span class="p">)</span>
-<span class="k">elif</span> <span class="n">hand</span> <span class="o">==</span> <span class="s2">&quot;Paper&quot;</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;It is a valid play.&quot;</span><span class="p">)</span>
-<span class="k">elif</span> <span class="n">hand</span> <span class="o">==</span> <span class="s2">&quot;Scissors&quot;</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;It is a valid play.&quot;</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">hand</span> <span class="o">==</span> <span class="s2">"Rock"</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"It is a valid play."</span><span class="p">)</span>
+<span class="k">elif</span> <span class="n">hand</span> <span class="o">==</span> <span class="s2">"Paper"</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"It is a valid play."</span><span class="p">)</span>
+<span class="k">elif</span> <span class="n">hand</span> <span class="o">==</span> <span class="s2">"Scissors"</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"It is a valid play."</span><span class="p">)</span>
 <span class="k">else</span><span class="p">:</span>    
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;It is an invalid play.&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"It is an invalid play."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -969,14 +1010,14 @@ document.write(`
 <p>Combining conditions with <code class="docutils literal notranslate"><span class="pre">or</span></code> reduces repetition and improves clarity.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># hand = input(&quot;What would you like to play? &quot;)</span>
-<span class="n">hand</span> <span class="o">=</span> <span class="s1">&#39;Shears&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># hand = input("What would you like to play? ")</span>
+<span class="n">hand</span> <span class="o">=</span> <span class="s1">'Shears'</span>
 
 <span class="c1"># Better: one combined condition, but `hand ==` is still repeated three times</span>
-<span class="k">if</span> <span class="n">hand</span> <span class="o">==</span> <span class="s2">&quot;Rock&quot;</span> <span class="ow">or</span> <span class="n">hand</span> <span class="o">==</span> <span class="s2">&quot;Paper&quot;</span> <span class="ow">or</span> <span class="n">hand</span> <span class="o">==</span> <span class="s2">&quot;Scissors&quot;</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;It is a valid play&quot;</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">hand</span> <span class="o">==</span> <span class="s2">"Rock"</span> <span class="ow">or</span> <span class="n">hand</span> <span class="o">==</span> <span class="s2">"Paper"</span> <span class="ow">or</span> <span class="n">hand</span> <span class="o">==</span> <span class="s2">"Scissors"</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"It is a valid play"</span><span class="p">)</span>
 <span class="k">else</span><span class="p">:</span>    
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;It is an invalid play&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"It is an invalid play"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -984,14 +1025,14 @@ document.write(`
 <p>The most <strong>Pythonic</strong> approach uses <code class="docutils literal notranslate"><span class="pre">in</span></code> to check if a value exists in a tuple, making the code concise and elegant.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># hand = input(&quot;What would you like to play? &quot;)</span>
-<span class="n">hand</span> <span class="o">=</span> <span class="s1">&#39;Shears&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># hand = input("What would you like to play? ")</span>
+<span class="n">hand</span> <span class="o">=</span> <span class="s1">'Shears'</span>
 
 <span class="c1"># Pythonic: `in` checks membership against a tuple in one concise expression</span>
-<span class="k">if</span> <span class="n">hand</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;Rock&quot;</span><span class="p">,</span> <span class="s2">&quot;Paper&quot;</span><span class="p">,</span> <span class="s2">&quot;Scissors&quot;</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;It is a valid play&quot;</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">hand</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"Rock"</span><span class="p">,</span> <span class="s2">"Paper"</span><span class="p">,</span> <span class="s2">"Scissors"</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"It is a valid play"</span><span class="p">)</span>
 <span class="k">else</span><span class="p">:</span>    
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;It is an invalid play&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"It is an invalid play"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1047,7 +1088,7 @@ document.write(`
 <p>Python’s <code class="docutils literal notranslate"><span class="pre">for</span></code> loop is built to iterate directly over any <em>iterable</em>, so in most cases you don’t need an index at all.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Peter Parker&#39;</span><span class="p">,</span> <span class="s1">&#39;Clark Kent&#39;</span><span class="p">,</span> <span class="s1">&#39;Wade Wilson&#39;</span><span class="p">,</span> <span class="s1">&#39;Bruce Wayne&#39;</span><span class="p">,</span> <span class="s1">&#39;Dr. Baek&#39;</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Peter Parker'</span><span class="p">,</span> <span class="s1">'Clark Kent'</span><span class="p">,</span> <span class="s1">'Wade Wilson'</span><span class="p">,</span> <span class="s1">'Bruce Wayne'</span><span class="p">,</span> <span class="s1">'Dr. Baek'</span><span class="p">]</span>
 
 <span class="c1"># Non-Pythonic: loop over indices, then index into the list on every iteration</span>
 <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">names</span><span class="p">)):</span>
@@ -1069,25 +1110,25 @@ document.write(`
 <p>Indexing also costs a little more at runtime: each <code class="docutils literal notranslate"><span class="pre">names[i]</span></code> triggers a separate <code class="docutils literal notranslate"><span class="pre">__getitem__</span></code> call, on top of the overhead of <code class="docutils literal notranslate"><span class="pre">range()</span></code> and <code class="docutils literal notranslate"><span class="pre">len()</span></code>. Python’s direct iteration protocol avoids that extra call. You can see the difference with <code class="docutils literal notranslate"><span class="pre">timeit</span></code>:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">timeit</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">timeit</span>
 
-<span class="n">names_big</span> <span class="o">=</span> <span class="p">[</span><span class="sa">f</span><span class="s1">&#39;name</span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s1">&#39;</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">100_000</span><span class="p">)]</span>
+<span class="n">names_big</span> <span class="o">=</span> <span class="p">[</span><span class="sa">f</span><span class="s1">'name</span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s1">'</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">100_000</span><span class="p">)]</span>
 
 <span class="c1"># Time the indexed version</span>
 <span class="n">t_indexed</span> <span class="o">=</span> <span class="n">timeit</span><span class="o">.</span><span class="n">timeit</span><span class="p">(</span>
-    <span class="s1">&#39;for i in range(len(names_big)): names_big[i]&#39;</span><span class="p">,</span>
+    <span class="s1">'for i in range(len(names_big)): names_big[i]'</span><span class="p">,</span>
     <span class="nb">globals</span><span class="o">=</span><span class="nb">globals</span><span class="p">(),</span> <span class="n">number</span><span class="o">=</span><span class="mi">100</span>
 <span class="p">)</span>
 
 <span class="c1"># Time the direct iteration</span>
 <span class="n">t_direct</span> <span class="o">=</span> <span class="n">timeit</span><span class="o">.</span><span class="n">timeit</span><span class="p">(</span>
-    <span class="s1">&#39;for name in names_big: name&#39;</span><span class="p">,</span>
+    <span class="s1">'for name in names_big: name'</span><span class="p">,</span>
     <span class="nb">globals</span><span class="o">=</span><span class="nb">globals</span><span class="p">(),</span> <span class="n">number</span><span class="o">=</span><span class="mi">100</span>
 <span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Indexed loop:  </span><span class="si">{</span><span class="n">t_indexed</span><span class="si">:</span><span class="s1">.4f</span><span class="si">}</span><span class="s1"> s&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Direct loop:   </span><span class="si">{</span><span class="n">t_direct</span><span class="si">:</span><span class="s1">.4f</span><span class="si">}</span><span class="s1"> s&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Indexed loop is </span><span class="si">{</span><span class="n">t_indexed</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">t_direct</span><span class="si">:</span><span class="s1">.2f</span><span class="si">}</span><span class="s1">x slower&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Indexed loop:  </span><span class="si">{</span><span class="n">t_indexed</span><span class="si">:</span><span class="s1">.4f</span><span class="si">}</span><span class="s1"> s'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Direct loop:   </span><span class="si">{</span><span class="n">t_direct</span><span class="si">:</span><span class="s1">.4f</span><span class="si">}</span><span class="s1"> s'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Indexed loop is </span><span class="si">{</span><span class="n">t_indexed</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">t_direct</span><span class="si">:</span><span class="s1">.2f</span><span class="si">}</span><span class="s1">x slower'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1103,7 +1144,7 @@ Indexed loop is 2.39x slower
 <p><strong>Manual Indexing with a Loop</strong>: This approach manually tracks the index using a separate variable, which works but is more error-prone and verbose.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Peter Parker&#39;</span><span class="p">,</span> <span class="s1">&#39;Clark Kent&#39;</span><span class="p">,</span> <span class="s1">&#39;Wade Wilson&#39;</span><span class="p">,</span> <span class="s1">&#39;Bruce Wayne&#39;</span><span class="p">,</span> <span class="s1">&#39;Dr. Baek&#39;</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Peter Parker'</span><span class="p">,</span> <span class="s1">'Clark Kent'</span><span class="p">,</span> <span class="s1">'Wade Wilson'</span><span class="p">,</span> <span class="s1">'Bruce Wayne'</span><span class="p">,</span> <span class="s1">'Dr. Baek'</span><span class="p">]</span>
 
 <span class="c1"># Manual index tracking: a separate counter variable has to be created,</span>
 <span class="c1"># incremented by hand, and kept in sync with the loop -- easy to get wrong</span>
@@ -1119,7 +1160,7 @@ Indexed loop is 2.39x slower
 <p><strong>Using <code class="docutils literal notranslate"><span class="pre">enumerate()</span></code> for Cleaner Looping</strong>: <code class="docutils literal notranslate"><span class="pre">enumerate()</span></code> simplifies index tracking by automatically pairing each item with its index.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Peter Parker&#39;</span><span class="p">,</span> <span class="s1">&#39;Clark Kent&#39;</span><span class="p">,</span> <span class="s1">&#39;Wade Wilson&#39;</span><span class="p">,</span> <span class="s1">&#39;Bruce Wayne&#39;</span><span class="p">,</span> <span class="s1">&#39;Dr. Baek&#39;</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Peter Parker'</span><span class="p">,</span> <span class="s1">'Clark Kent'</span><span class="p">,</span> <span class="s1">'Wade Wilson'</span><span class="p">,</span> <span class="s1">'Bruce Wayne'</span><span class="p">,</span> <span class="s1">'Dr. Baek'</span><span class="p">]</span>
 
 <span class="c1"># enumerate() yields (index, value) pairs directly -- no manual counter needed</span>
 <span class="k">for</span> <span class="n">index</span><span class="p">,</span> <span class="n">name</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">names</span><span class="p">):</span>
@@ -1131,7 +1172,7 @@ Indexed loop is 2.39x slower
 <p><strong>Starting Index from a Custom Value</strong>: You can customize the starting index with <code class="docutils literal notranslate"><span class="pre">enumerate(...,</span> <span class="pre">start=1)</span></code> for more control over output formatting.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Peter Parker&#39;</span><span class="p">,</span> <span class="s1">&#39;Clark Kent&#39;</span><span class="p">,</span> <span class="s1">&#39;Wade Wilson&#39;</span><span class="p">,</span> <span class="s1">&#39;Bruce Wayne&#39;</span><span class="p">,</span> <span class="s1">&#39;Dr. Baek&#39;</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Peter Parker'</span><span class="p">,</span> <span class="s1">'Clark Kent'</span><span class="p">,</span> <span class="s1">'Wade Wilson'</span><span class="p">,</span> <span class="s1">'Bruce Wayne'</span><span class="p">,</span> <span class="s1">'Dr. Baek'</span><span class="p">]</span>
 
 <span class="c1"># start=1 shifts the reported index without changing the underlying list</span>
 <span class="k">for</span> <span class="n">index</span><span class="p">,</span> <span class="n">name</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">names</span><span class="p">,</span> <span class="n">start</span><span class="o">=</span><span class="mi">1</span><span class="p">):</span>
@@ -1148,13 +1189,13 @@ Indexed loop is 2.39x slower
 <p><strong>Manual Indexing with <code class="docutils literal notranslate"><span class="pre">enumerate()</span></code></strong>: This approach uses <code class="docutils literal notranslate"><span class="pre">enumerate()</span></code> to access both the index and the value, allowing you to manually retrieve corresponding elements from another list.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">heroes</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Spiderman&#39;</span><span class="p">,</span> <span class="s1">&#39;Superman&#39;</span><span class="p">,</span> <span class="s1">&#39;Deadpool&#39;</span><span class="p">,</span> <span class="s1">&#39;Batman&#39;</span><span class="p">,</span> <span class="s1">&#39;Pirate Captain&#39;</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">heroes</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Spiderman'</span><span class="p">,</span> <span class="s1">'Superman'</span><span class="p">,</span> <span class="s1">'Deadpool'</span><span class="p">,</span> <span class="s1">'Batman'</span><span class="p">,</span> <span class="s1">'Pirate Captain'</span><span class="p">]</span>
 
 <span class="c1"># Using the index from enumerate() to look up the matching item in a second list --</span>
 <span class="c1"># works, but still relies on indexing and assumes both lists are the same length</span>
 <span class="k">for</span> <span class="n">index</span><span class="p">,</span> <span class="n">name</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">names</span><span class="p">):</span>
     <span class="n">hero</span> <span class="o">=</span> <span class="n">heroes</span><span class="p">[</span><span class="n">index</span><span class="p">]</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1"> is actually </span><span class="si">{</span><span class="n">hero</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1"> is actually </span><span class="si">{</span><span class="n">hero</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1164,7 +1205,7 @@ Indexed loop is 2.39x slower
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># zip() pairs up corresponding elements from both lists directly -- no indexing at all</span>
 <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">hero</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">names</span><span class="p">,</span> <span class="n">heroes</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1"> is actually </span><span class="si">{</span><span class="n">hero</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1"> is actually </span><span class="si">{</span><span class="n">hero</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1172,11 +1213,11 @@ Indexed loop is 2.39x slower
 <p><strong>Extending <code class="docutils literal notranslate"><span class="pre">zip()</span></code> to More Than Two Lists</strong>: You can use <code class="docutils literal notranslate"><span class="pre">zip()</span></code> with three or more lists to combine related data from multiple sources in a single loop.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">universes</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Marvel&#39;</span><span class="p">,</span> <span class="s1">&#39;DC&#39;</span><span class="p">,</span> <span class="s1">&#39;Marvel&#39;</span><span class="p">,</span> <span class="s1">&#39;DC&#39;</span><span class="p">,</span> <span class="s1">&#39;USAFA&#39;</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">universes</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Marvel'</span><span class="p">,</span> <span class="s1">'DC'</span><span class="p">,</span> <span class="s1">'Marvel'</span><span class="p">,</span> <span class="s1">'DC'</span><span class="p">,</span> <span class="s1">'USAFA'</span><span class="p">]</span>
 
 <span class="c1"># zip() scales to any number of lists; it stops at the shortest one if lengths differ</span>
 <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">hero</span><span class="p">,</span> <span class="n">universe</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">names</span><span class="p">,</span> <span class="n">heroes</span><span class="p">,</span> <span class="n">universes</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1"> is actually </span><span class="si">{</span><span class="n">hero</span><span class="si">}</span><span class="s1"> from </span><span class="si">{</span><span class="n">universe</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1"> is actually </span><span class="si">{</span><span class="n">hero</span><span class="si">}</span><span class="s1"> from </span><span class="si">{</span><span class="n">universe</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1254,15 +1295,17 @@ Indexed loop is 2.39x slower
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Contents
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#agenda">Agenda</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#builtin-containers">1. Built‑in Containers</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#lists">Lists</a></li>
@@ -1334,8 +1377,8 @@ By Stan Baek
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>
