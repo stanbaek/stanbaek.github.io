@@ -4,20 +4,24 @@
 format: jb-book
 root: intro
 parts:
+- caption: Research
+  chapters:
+  - url: https://afnasa-uli.github.io/flightdata
+    title: 'NASA ULI'
 - caption: Teaching
   chapters:
-  - url: https://stanbaek.github.io/ece487
-    title: ECE487 Advanced Robotics
+  - url: https://ece487.github.io
+    title: 'ECE487 Advanced Robotics'
   - url: https://usafa-ece.github.io/ece382/intro.html
-    title: ECE382 Embedded Computer Systems
-  - url: https://stanbaek.github.io/ece387
-    title: ECE387 Intro to Robotic Systems
-  - url: https://usafa-ece.github.io/ece346/intro.html
-    title: ECE346 Engineering Math
+    title: 'ECE382 Embedded Computer Systems'
+  - url: https://ece-387.github.io
+    title: 'ECE387 Intro to Robotic Systems'
+  - url: https://ece346.github.io
+    title: 'ECE346 Engineering Math'
   - url: https://usafa-ece.github.io/ece333/intro.html
-    title: ECE333 Signals & Systems
+    title: 'ECE333 Signals & Systems'
   - url: https://usafa-ece.github.io/ece281-book/intro.html
-    title: ECE281 Digital Design and Computer Architecture
+    title: 'ECE281 Digital Design and Computer Architecture'
 - caption: Blog
   chapters:
   - file: NoPointer.ipynb
